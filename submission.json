@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "commands": {
+    "setup": "npm install",
+    "test": "npm test -- --coverage",
+    "lint": "npm run lint",
+    "verify": "npm run build"
+  }
+}
